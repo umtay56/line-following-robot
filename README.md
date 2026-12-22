@@ -18,6 +18,7 @@ A two-wheel car that follows a black tape line on a light surface. Five infrared
 - `code/line_following_robot/line_following_robot.ino` – Arduino code
 - `hardware/wiring_diagram.svg` – wiring diagram
 - `report/Project_Report.pdf` – project report
+- `video/Demo_Video.mp4` – demonstration video
 
 ## Hardware
 
